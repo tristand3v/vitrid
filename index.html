@@ -4,36 +4,195 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Vitrid — Todo lo que buscas, más cerca</title>
-  <meta name="description" content="Vitrid conecta a vecinos con gásfiter, carpinteros, panaderos, técnicos, profesionales y pymes de su comuna, en todo Chile.">
+  <meta name="description" content="Encuentra gásfiter, electricistas, panaderías, profesionales y pymes de tu comuna en Chile. Mira trabajos, reseñas reales y contacta directo por WhatsApp. Publica tu negocio gratis.">
+  <meta name="theme-color" content="#0E0B1F">
+  <link rel="canonical" href="https://tristand3v.github.io/vitrid/">
   <link rel="icon" href="icon.png">
+  <link rel="apple-touch-icon" href="icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Vitrid">
+  <meta property="og:locale" content="es_CL">
+  <meta property="og:title" content="Vitrid — Todo lo que buscas, más cerca">
+  <meta property="og:description" content="Encuentra gásfiter, electricistas, panaderías, profesionales y pymes de tu comuna en Chile. Mira trabajos, reseñas reales y contacta directo por WhatsApp. Publica tu negocio gratis.">
+  <meta property="og:url" content="https://tristand3v.github.io/vitrid/">
+  <meta property="og:image" content="https://tristand3v.github.io/vitrid/logo-completo.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="estilos.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Vitrid","operatingSystem":"Android","applicationCategory":"LifestyleApplication","description":"Marketplace de servicios, oficios y pymes por comuna en Chile.","offers":{"@type":"Offer","price":"0","priceCurrency":"CLP"},"url":"https://tristand3v.github.io/vitrid/"}</script>
 </head>
 <body>
-  <header>
-    <div class="contenedor">
-      <a href="./"><img src="logo-completo.png" alt="Vitrid"></a>
-      <nav><a href="privacidad.html">Privacidad</a><a href="terminos.html">Términos</a></nav>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="cabecera">
+  <div class="contenedor">
+    <a class="marca" href="./" aria-label="Vitrid, inicio"><img src="logo-completo-oscuro.png" alt="Vitrid" width="110" height="34"></a>
+    <nav class="menu" id="menu" aria-label="Principal"><a href="negocios.html">Para negocios</a><a href="planes.html">Planes</a><a href="fundadores.html">Fundadores</a><a href="embajadores.html">Embajadores</a><a href="ayuda.html">Ayuda</a></nav>
+    <div class="acciones">
+      <a class="boton boton-chico boton-borde" href="negocios.html">Publica tu negocio</a>
+      <a class="boton boton-chico boton-claro" href="descargar.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg> Descargar</a>
+      <button class="boton-menu" aria-label="Abrir menú" aria-controls="menu" aria-expanded="false"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
-  </header>
-  <main>
-    <div class="contenedor">
-      <section class="hero">
-        <img src="icon.png" alt="">
-        <h1>Vitrid</h1>
-        <p class="lema">Todo lo que buscas, más cerca.</p>
-        <p class="aviso">App para Android en etapa beta 🚀 Muy pronto en Google Play.</p>
-      </section>
-      <div class="tarjetas">
-        <div class="tarjeta"><h3>🔎 Encuentra</h3><p>Gásfiter, carpinteros, panaderos, técnicos, salud, profesionales y pymes de tu comuna.</p></div>
-        <div class="tarjeta"><h3>🏪 Muestra tu negocio</h3><p>Crea tu vitrina gratis con fotos, servicios, precios y contacto directo por WhatsApp.</p></div>
-        <div class="tarjeta"><h3>⭐ Confía</h3><p>Reseñas reales de vecinos e insignias para los proveedores destacados.</p></div>
-        <div class="tarjeta"><h3>🇨🇱 Todo Chile</h3><p>Las 346 comunas del país, desde Santiago hasta Curanilahue o San Carlos.</p></div>
+  </div>
+</header>
+<main id="contenido">
+
+<section class="hero oscuro">
+  <div class="contenedor">
+    <div class="hero-texto">
+      <span class="sello"><i></i> Beta abierta para Android · Todo Chile</span>
+      <h1>Todo lo que buscas, <span>más cerca.</span></h1>
+      <p class="bajada">Encuentra gásfiter, electricistas, panaderías, profesores y cientos de pymes de tu comuna. Mira sus trabajos, lee reseñas reales y contáctalos directo por WhatsApp.</p>
+      <form class="buscador" id="buscador" role="search">
+        <label><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" placeholder="¿Qué necesitas? Ej: gásfiter" aria-label="¿Qué servicio necesitas?"></label>
+        <button class="boton boton-primario" type="submit">Buscar</button>
+      </form>
+      <div class="hero-chips"><a href="descargar.html?busco=Gásfiter">Gásfiter</a><a href="descargar.html?busco=Electricista">Electricista</a><a href="descargar.html?busco=Panadería">Panadería</a><a href="descargar.html?busco=Mecánico">Mecánico</a><a href="descargar.html?busco=Clases particulares">Clases particulares</a></div>
+    </div>
+    <div class="telefono" aria-hidden="true"><div class="pantalla">
+<div class="barra"><span>9:41</span><span>●●● ▮</span></div>
+<div class="hola">Hola 👋<b>¿Qué necesitas hoy?</b></div>
+<div class="comuna">📍 Concepción</div>
+<div class="busca"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg> Gásfiter, panadería, profesor…</div>
+<div class="cats"><div><span>🔧</span>Gásfiter</div><div><span>⚡</span>Eléctrico</div><div><span>🪚</span>Carpintero</div><div><span>🥐</span>Panadería</div></div>
+<h4>Recomendados cerca de ti</h4>
+<div class="ficha"><div class="av" style="background:linear-gradient(135deg,#7C3AED,#4C1D95)">GR</div><div><b>Gasfitería Rodríguez</b><small>★ 4,9 · 38 reseñas · Concepción</small><div class="ins"><em class="f">Fundador</em><em class="v">Verificado</em></div></div></div>
+<div class="ficha"><div class="av" style="background:linear-gradient(135deg,#F97316,#C2410C)">DM</div><div><b>Dulce Masa Panadería</b><small>★ 4,8 · 21 reseñas · Talcahuano</small><div class="ins"><em class="a">1 año en Vitrid</em></div></div></div>
+<div class="ficha"><div class="av" style="background:linear-gradient(135deg,#0EA5E9,#0369A1)">EV</div><div><b>Electro Valdés</b><small>★ 5,0 · 9 reseñas · Chiguayante</small><div class="ins"><em class="n">Nueva en Vitrid</em></div></div></div>
+</div></div>
+  </div>
+  <div class="contenedor franja"><div class="cifras">
+    <div><b>346</b><span>comunas de Chile</span></div>
+    <div><b>68</b><span>rubros y oficios</span></div>
+    <div><b>$0</b><span>comisión por trabajo</span></div>
+    <div><b>1 toque</b><span>para hablar por WhatsApp</span></div>
+  </div></div>
+</section>
+
+<section class="seccion">
+  <div class="contenedor centrado">
+    <span class="antetitulo">Cómo funciona</span>
+    <h2 class="titulo">Simple para quien busca.<br>Poderoso para quien ofrece.</h2>
+    <div class="pestanas" role="tablist" aria-label="Cómo funciona">
+      <button role="tab" aria-selected="true" aria-controls="pasos-cliente" id="tab-cliente">Busco un servicio</button>
+      <button role="tab" aria-selected="false" aria-controls="pasos-negocio" id="tab-negocio">Tengo un negocio</button>
+    </div>
+    <div id="pasos-cliente" role="tabpanel" aria-labelledby="tab-cliente" class="pasos" style="text-align:left">
+      <div class="paso"><div class="n">1</div><h3>Elige tu comuna</h3><p>Descarga la app y entra con tu correo o tu cuenta de Google. Sin contraseñas.</p></div>
+      <div class="paso"><div class="n">2</div><h3>Busca y compara</h3><p>Explora por rubro, mira fotos de trabajos reales, precios, horarios, reseñas e insignias de confianza.</p></div>
+      <div class="paso"><div class="n">3</div><h3>Contacta directo</h3><p>Escribe por WhatsApp o llama en un toque. Sin intermediarios ni comisiones. Después, deja tu reseña.</p></div>
+    </div>
+    <div id="pasos-negocio" role="tabpanel" aria-labelledby="tab-negocio" class="pasos" style="text-align:left" hidden>
+      <div class="paso"><div class="n">1</div><h3>Crea tu vitrina gratis</h3><p>Sube tu logo, fotos de tus trabajos, servicios, precios, horario y WhatsApp en minutos.</p></div>
+      <div class="paso"><div class="n">2</div><h3>Aparece en tu comuna</h3><p>Los vecinos que buscan tu rubro te encuentran. Con Premium, también en las comunas que cubres.</p></div>
+      <div class="paso"><div class="n">3</div><h3>Recibe clientes</h3><p>Te contactan directo por WhatsApp. Suma reseñas, insignias y antigüedad que generan confianza.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion gris">
+  <div class="contenedor">
+    <span class="antetitulo">Categorías</span>
+    <h2 class="titulo">De la gasfitería a la repostería.</h2>
+    <p class="bajada">12 categorías y 68 rubros para encontrar a quien necesitas, en tu propia comuna.</p>
+    <div class="rejilla r4"><div class="categoria"><span>🏠</span><div>Hogar y construcción<small>Gásfiter, electricista, carpintero</small></div></div><div class="categoria"><span>🛠️</span><div>Técnicos y reparaciones<small>Línea blanca, celulares, PC</small></div></div><div class="categoria"><span>🚗</span><div>Vehículos<small>Mecánico, desabolladura, grúas</small></div></div><div class="categoria"><span>🩺</span><div>Salud y bienestar<small>Enfermería, kinesiología</small></div></div><div class="categoria"><span>💼</span><div>Profesionales<small>Contador, abogado, ingeniería</small></div></div><div class="categoria"><span>📚</span><div>Educación y clases<small>Clases particulares, idiomas</small></div></div><div class="categoria"><span>💇</span><div>Belleza y cuidado<small>Peluquería, manicure, barbería</small></div></div><div class="categoria"><span>🥐</span><div>Comida y repostería<small>Panaderías, tortas, colaciones</small></div></div><div class="categoria"><span>🎉</span><div>Eventos y fotografía<small>Fotógrafos, banquetería, DJ</small></div></div><div class="categoria"><span>🐾</span><div>Mascotas<small>Veterinaria, peluquería canina</small></div></div><div class="categoria"><span>👨‍👩‍👧</span><div>Cuidado y familia<small>Niñeras, cuidado de adultos</small></div></div><div class="categoria"><span>🏪</span><div>Pymes y comercio<small>Almacenes, tiendas, emprendimientos</small></div></div></div>
+  </div>
+</section>
+
+<section class="seccion">
+  <div class="contenedor dividido">
+    <div>
+      <span class="antetitulo">Confianza</span>
+      <h2 class="titulo">Elige con información, no a ciegas.</h2>
+      <p class="bajada">Cada vitrina muestra señales que te ayudan a decidir a quién contratar.</p>
+      <ul class="lista-check">
+        <li><div><b>Reseñas de vecinos reales</b><span>Solo personas con cuenta pueden opinar, una reseña por vitrina.</span></div></li>
+        <li><div><b>Insignias de confianza</b><span>Fundador, Verificado, Embajador y antigüedad en la plataforma.</span></div></li>
+        <li><div><b>Trabajos a la vista</b><span>Fotos que puedes ampliar para ver el detalle antes de contactar.</span></div></li>
+        <li><div><b>Antigüedad visible</b><span>"En Vitrid desde…": mientras más tiempo, más trayectoria comprobable.</span></div></li>
+      </ul>
+      <div class="insignias"><span class="insignia f"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="14" r="6"/><path d="M8.5 9 6 3h4l2 4 2-4h4l-2.5 6"/><path d="m12 11.5.9 1.8 2 .3-1.5 1.4.4 2-1.8-1-1.8 1 .4-2-1.5-1.4 2-.3z"/></svg> Fundador de tu comuna</span><span class="insignia v"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.4 8.4 8 9 4.6-.6 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg> Verificado</span><span class="insignia e"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9z"/></svg> Embajador Oro</span><span class="insignia n"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 12C12 7 8 5 4 5c0 4 3 7 8 7z"/><path d="M12 14c0-4 3-6 7-6 0 4-3 6-7 6z"/></svg> Nueva en Vitrid</span><span class="insignia v"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 2 años en Vitrid</span></div>
+    </div>
+    <div class="panel">
+      <span class="antetitulo">Seguridad</span>
+      <h3 style="font-size:26px;color:#fff">Contrata con tranquilidad</h3>
+      <ul class="lista-check">
+        <li><div><b>Pide presupuesto por escrito</b><span>Acuerda precio, plazo y garantía por WhatsApp antes de empezar.</span></div></li>
+        <li><div><b>No pagues todo por adelantado</b><span>Un abono razonable y el resto contra trabajo terminado.</span></div></li>
+        <li><div><b>Pide boleta o factura</b><span>Te protege como consumidor y apoya a la pyme formal.</span></div></li>
+      </ul>
+      <p style="margin-top:22px;position:relative;z-index:1"><a href="ayuda.html#seguridad">Ver todos los consejos de seguridad →</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="seccion oscuro">
+  <div class="contenedor dividido">
+    <div>
+      <span class="antetitulo">Para negocios</span>
+      <h2 class="titulo" style="color:#fff">Tu negocio, a la vista de toda tu comuna.</h2>
+      <p class="bajada">Vitrid es la vitrina digital para maestros, profesionales y pymes que viven de la recomendación. Sin comisiones por trabajo y con contacto directo.</p>
+      <ul class="lista-check">
+        <li><div><b>Vitrina profesional en minutos</b><span>Logo, fotos, servicios con precio, horario y comunas de cobertura.</span></div></li>
+        <li><div><b>Hasta 3 vitrinas por cuenta</b><span>¿Tienes más de un emprendimiento? Gestiónalos desde una sola cuenta.</span></div></li>
+        <li><div><b>Estadísticas reales</b><span>Visitas a tu vitrina y toques en WhatsApp o llamar.</span></div></li>
+      </ul>
+      <div class="hero-ctas"><a class="boton boton-claro" href="negocios.html">Conoce Vitrid para negocios</a><a class="boton boton-borde" style="color:#fff" href="planes.html">Ver planes</a></div>
+    </div>
+    <div class="rejilla r2" style="margin-top:0">
+      <div class="tarjeta"><div class="icono"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="14" r="6"/><path d="M8.5 9 6 3h4l2 4 2-4h4l-2.5 6"/><path d="m12 11.5.9 1.8 2 .3-1.5 1.4.4 2-1.8-1-1.8 1 .4-2-1.5-1.4 2-.3z"/></svg></div><h3>Fundadores</h3><p>Las primeras 10 vitrinas de cada comuna reciben <b style="color:#fff">plan Pro gratis por 90 días</b> y su insignia.</p><p style="margin-top:14px"><a href="fundadores.html">Ver programa →</a></p></div>
+      <div class="tarjeta"><div class="icono"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7"/><path d="M18 14a6 6 0 0 1 3.5 6"/></svg></div><h3>Embajadores</h3><p>Invita a tu comuna y gana <b style="color:#fff">1 mes de Pro por cada negocio</b> que se sume. Hasta Premium permanente.</p><p style="margin-top:14px"><a href="embajadores.html">Ver programa →</a></p></div>
+      <div class="tarjeta"><div class="icono"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/></svg></div><h3>Planes flexibles</h3><p>Parte gratis. Sube a Pro o Premium cuando tu negocio lo necesite.</p><p style="margin-top:14px"><a href="planes.html">Comparar planes →</a></p></div>
+      <div class="tarjeta"><div class="icono"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></div><h3>0% comisión</h3><p>Lo que cobras es tuyo. Vitrid no se queda con parte de tus trabajos.</p><p style="margin-top:14px"><a href="ayuda.html#negocios">Preguntas frecuentes →</a></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion">
+  <div class="contenedor centrado">
+    <span class="antetitulo">Planes</span>
+    <h2 class="titulo">Empieza gratis. Crece cuando quieras.</h2>
+    <div class="planes" style="text-align:left"><div class="plan">
+<h3>Gratis</h3><p class="precio">$0 <small>para siempre</small></p><p class="desc">Todo lo necesario para que tu comuna te encuentre.</p><ul><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>1 vitrina</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Perfil con servicios y precios</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Hasta 3 fotos de tus trabajos</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Apareces en las búsquedas de tu comuna</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Reseñas de tus clientes</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Contacto directo por WhatsApp y llamada</span></li></ul><a class="boton boton-oscuro" href="descargar.html">Crear mi vitrina</a></div><div class="plan destacado"><span class="etiqueta">MÁS ELEGIDO</span>
+<h3>Pro</h3><p class="precio">$9.990 <small>/ mes</small></p><p class="desc">Para el negocio que quiere destacar y crecer.</p><ul><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span><b>2 vitrinas</b></span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Fotos ilimitadas</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Insignia <b>Verificado</b></span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Estadísticas de visitas y contactos</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Mejor posición en tu comuna</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Todo lo del plan Gratis</span></li></ul><a class="boton boton-claro" href="fundadores.html">Obtener Pro gratis</a></div><div class="plan">
+<h3>Premium</h3><p class="precio">$19.990 <small>/ mes</small></p><p class="desc">Para quienes atienden varias comunas o tienen más de un negocio.</p><ul><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span><b>Hasta 3 vitrinas</b></span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Destacado en tu categoría</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Cobertura en varias comunas</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Recibe cotizaciones</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Todo lo del plan Pro</span></li></ul><a class="boton boton-oscuro" href="embajadores.html">Obtener Premium</a></div></div>
+    <div style="text-align:left"><div class="nota"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.5h.01"/></svg><span><b>Vitrid está en beta.</b> Los pagos aún no están activos: hoy los planes Pro y Premium se obtienen <b>gratis</b> siendo <a href="fundadores.html">Fundador</a> o <a href="embajadores.html">Embajador</a>. Te avisaremos antes de activar cualquier cobro, y nunca se cobrará sin tu aceptación.</span></div></div>
+  </div>
+</section>
+
+<section class="seccion gris">
+  <div class="contenedor estrecho">
+    <div class="centrado"><span class="antetitulo">Preguntas frecuentes</span><h2 class="titulo">¿Tienes dudas?</h2></div>
+    <div class="faq"><details><summary>¿Vitrid es gratis?</summary><div><p>Sí. Buscar y contactar proveedores es 100% gratis. Para negocios, la vitrina básica también es gratis para siempre; los planes Pro y Premium agregan más vitrinas, fotos ilimitadas, estadísticas y mejor posición.</p></div></details><details><summary>¿Cómo descargo la app?</summary><div><p>Vitrid está en beta para Android. Revisa la <a href="descargar.html">página de descarga</a> con la guía paso a paso. Muy pronto estará en Google Play.</p></div></details><details><summary>¿Vitrid cobra comisión por cada trabajo?</summary><div><p>No. El contacto es directo entre cliente y proveedor por WhatsApp o llamada. Vitrid no intermedia pagos ni cobra comisión.</p></div></details><details><summary>¿En qué comunas funciona?</summary><div><p>En las 346 comunas de Chile. Si en tu comuna aún hay pocos proveedores, la app te muestra los más cercanos, y si tienes un negocio puedes ser de los primeros: <a href="fundadores.html">Fundadores</a>.</p></div></details><details><summary>¿Hay app para iPhone?</summary><div><p>Por ahora solo Android. La versión para iPhone está en nuestros planes; <a href="mailto:contacto@vitrid.cl?subject=Avisarme%20Vitrid%20iPhone">escríbenos</a> y te avisamos cuando esté lista.</p></div></details></div>
+    <p class="centrado" style="margin-top:28px"><a class="boton boton-oscuro" href="ayuda.html">Ir al centro de ayuda</a></p>
+  </div>
+</section>
+<section class="seccion-chica"><div class="contenedor"><div class="llamado"><div><h2>Lleva tu comuna en el bolsillo.</h2><p>Descarga Vitrid y encuentra a quien necesitas, o publica tu negocio gratis hoy.</p></div><div class="hero-ctas"><a class="boton boton-claro" href="descargar.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg> Descargar Vitrid</a><a class="boton boton-borde" style="color:#fff" href="negocios.html">Publica tu negocio</a></div></div></div></section>
+</main>
+<footer class="pie">
+  <div class="contenedor">
+    <div class="columnas">
+      <div>
+        <img src="logo-completo-oscuro.png" alt="Vitrid" width="130" height="40">
+        <p>La vitrina de los oficios, servicios y pymes de tu comuna. Hecho en Chile, para todo Chile.</p>
+      </div>
+      <div>
+        <h4>Vitrid</h4>
+        <ul><li><a href="./">Inicio</a></li><li><a href="descargar.html">Descargar la app</a></li><li><a href="negocios.html">Para negocios</a></li><li><a href="planes.html">Planes y precios</a></li></ul>
+      </div>
+      <div>
+        <h4>Programas y ayuda</h4>
+        <ul><li><a href="fundadores.html">Fundadores</a></li><li><a href="embajadores.html">Embajadores</a></li><li><a href="ayuda.html">Centro de ayuda</a></li><li><a href="ayuda.html#seguridad">Consejos de seguridad</a></li></ul>
+      </div>
+      <div>
+        <h4>Legal y contacto</h4>
+        <ul><li><a href="terminos.html">Términos y condiciones</a></li><li><a href="privacidad.html">Política de privacidad</a></li><li><a href="eliminar-cuenta.html">Eliminar mi cuenta</a></li><li><a href="mailto:contacto@vitrid.cl">Escríbenos</a></li></ul>
       </div>
     </div>
-  </main>
-  <footer>
-    <a href="privacidad.html">Política de Privacidad</a> · <a href="terminos.html">Términos y Condiciones</a> · <a href="eliminar-cuenta.html">Eliminar mi cuenta</a><br>
-    © 2026 Vitrid · Hecho en Chile
-  </footer>
+    <div class="base"><span>© <span id="anio">2026</span> Vitrid · Hecho en Chile 🇨🇱</span><span>Vitrid no cobra comisión ni intermedia pagos entre clientes y proveedores.</span></div>
+  </div>
+</footer>
+<script src="app.js"></script>
 </body>
 </html>

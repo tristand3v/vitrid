@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tristand3v.github.io/vitrid/sitemap.xml
