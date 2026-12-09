@@ -1,0 +1,6 @@
+# Archivos del repositorio que no se publican como parte de la web
+.git/
+wrangler.jsonc
+.assetsignore
+.nojekyll
+CNAME

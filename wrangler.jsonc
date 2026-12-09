@@ -1,0 +1,13 @@
+// Configuración para publicar vitrid.cl en Cloudflare (Workers con archivos estáticos).
+// La web es estática: no hay paso de compilación, se publican los archivos tal cual.
+{
+  "name": "vitrid",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./",
+    // Mantiene las URLs como hoy (/descargar.html, sin redirigir a /descargar).
+    "html_handling": "none",
+    // Rutas inexistentes (/invita/CODIGO, /p/ID) usan 404.html, igual que en GitHub Pages.
+    "not_found_handling": "404-page"
+  }
+}
